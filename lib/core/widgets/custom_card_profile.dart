@@ -1,12 +1,15 @@
 
 
+// ignore_for_file: must_be_immutable
+
 import 'package:flutter/material.dart';
 import 'package:grocery_app/core/theme/app_colors.dart';
 
 class AppCustomcard extends StatelessWidget {
  final  String title; 
  final IconData icon;
-  const AppCustomcard({super.key,required this.title,required this.icon});
+ void Function()? onPressed;
+   AppCustomcard({super.key,required this.title,required this.icon,this.onPressed});
 
   @override
   Widget build(BuildContext context) {
@@ -19,9 +22,9 @@ class AppCustomcard extends StatelessWidget {
                             SizedBox(width: 10,),
                             Text(title,style: TextStyle(fontSize: 22,color:AppColors.black),) ],
                         ),
-                        IconButton(onPressed: () {
+                        IconButton(onPressed: onPressed
                           
-                        },icon: Icon(Icons.arrow_forward_ios,color:Colors.black,size: 20, ))
+                        ,icon: Icon(Icons.arrow_forward_ios,color:Colors.black,size: 20, ))
                                 
                                  ])),
     );

@@ -1,6 +1,7 @@
-// ignore_for_file: camel_case_types
+// ignore_for_file: camel_case_types, unused_import
 
 import 'package:flutter/material.dart';
+import 'package:grocery_app/features/auth/presentation/screens/favorite_screen.dart';
 import 'package:grocery_app/features/auth/presentation/screens/profile_screen.dart';
 
 class Grocery_App extends StatelessWidget {
@@ -10,7 +11,8 @@ class Grocery_App extends StatelessWidget {
   Widget build(BuildContext context) {
     return const MaterialApp(
       debugShowCheckedModeBanner: false,
-      home: ProfileScreen(),
+      //home: MyFavorite(),
+      home:ProfileScreen()
     );
   }
 }
